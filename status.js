@@ -3,7 +3,7 @@
    Terhubung ke Google Apps Script (Code.gs)
    ====================================================== */
 (function initRemoteMaintenanceSystem() {
-  const GAS_URL = "https://script.google.com/macros/s/AKfycbwDIsk17du2rzgJKDcWNvlJCAjzRlOd2ZhobbYmrr1Kxecp1dy1DqhGg_K8_arU5yQ6/exec";
+  const GAS_URL = "https://script.google.com/macros/s/AKfycbwLeQcEo4fGoKQOfzv6hi77JgHiQaIZK2jD157PemzDoPFJhZnnCgMuLRUEi5OcGwA-/exec";
   const STORAGE_KEY = "jtp_maintenance_config_v2";
   const ADMIN_TOKEN_KEY = "jtp_admin_maintenance_token_v2";
   const IS_ADMIN_ROUTE = new URLSearchParams(window.location.search).get("admin") === "1";
